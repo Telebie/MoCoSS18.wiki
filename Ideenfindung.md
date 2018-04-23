@@ -5,7 +5,7 @@
 	- Sensoren benutzen 
 
 
-## Ideenfindung:
+## Ideen:
 
 	- Ortungssystem (Machbar)
 	- Produktfinder (Machbar)
